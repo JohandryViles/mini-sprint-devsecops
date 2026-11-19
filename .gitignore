@@ -20,6 +20,7 @@ reporte-*.json
 capturas/
 
 # IDE / sistema
-.vscode/
 .idea/
 .DS_Store
+config.bat
+node_modules
